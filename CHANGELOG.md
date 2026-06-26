@@ -2,6 +2,14 @@
 
 ---
 
+## [ v0.0.3 ]
+
+**⬩ whats new**
+
+- add all feature suggestions: latex code panel, templates, color picker, pdf export, drag-to-reorder history, auto-save, swap preview/mathlive positions
+
+---
+
 ## [ v0.0.2 ]
 
 **⬩ whats new**
