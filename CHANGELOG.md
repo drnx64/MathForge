@@ -2,6 +2,14 @@
 
 ---
 
+## [ v0.0.3d ]
+
+**⬩ bug fixes**
+
+- typescript build errors
+
+---
+
 ## [ v0.0.3 ]
 
 **⬩ whats new**
